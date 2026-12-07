@@ -1,0 +1,19 @@
+Source: screen
+Section: community/misc
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1),
+ mawk:native, libncursesw-dev (>= 6.6+ds1-1)
+Standards-Version: 4.7.4
+Homepage: https://www.gnu.org/software/screen/
+Vcs-Git: https://github.com/blueberrypieos/screen.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/screen
+Rules-Requires-Root: no
+
+Package: screen
+Architecture: darwin-arm64
+Depends: libsystem (>= 1356-3), libncursesw (>= 6.6+ds1-1), system-cmds (>= 1042.120.1+ds2-1)
+Description: terminal multiplexer with session management
+ GNU Screen runs multiple terminal sessions in a single terminal.
+ Sessions can be detached and resumed. It supports scrollback,
+ copy and paste, and UTF-8 text.

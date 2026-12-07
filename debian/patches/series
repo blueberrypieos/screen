@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) 2026 The Blueberry Pie OS Authors
+single-user.patch
+CVE-2021-26937.patch
+CVE-2015-6806.patch
+CVE-2009-1214.patch
+CVE-2026-71410.patch

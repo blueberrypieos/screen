@@ -1,0 +1,5 @@
+screen/config.h.in
+screen/osdef.h.in
+screen/osdef.sh
+screen/term.sh
+screen/tty.sh
